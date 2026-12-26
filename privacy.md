@@ -1,20 +1,20 @@
 # Privacy Policy
 
-_Last updated: [DATE]_
+_Last updated: 26/12/2026_
 
-This policy covers **[APP NAME]**, a private tool that makes short videos and uploads them to the YouTube channels of its
-operator, **[OPERATOR NAME]**. Contact: **[CONTACT EMAIL]**.
+This policy covers **ShortsUploader**, a private tool that makes short videos and uploads them to the YouTube channels of its
+operator, **Te Ti Kai**. Contact: **ymdt142@gmail.com**.
 
 ## YouTube API Services
 
-[APP NAME] uses YouTube API Services to upload videos and to read back their status. By using it you agree to be bound by
+ShortsUploader uses YouTube API Services to upload videos and to read back their status. By using it you agree to be bound by
 the YouTube Terms of Service: https://www.youtube.com/t/terms
 
 Google's handling of your data is described in the Google Privacy Policy: https://policies.google.com/privacy
 
 ## Who uses it
 
-Only the operator uses [APP NAME], for channels they own or manage. It has no public sign-up and no other users.
+Only the operator uses ShortsUploader, for channels they own or manage. It has no public sign-up and no other users.
 
 ## What it stores
 
@@ -40,7 +40,7 @@ and its metadata, which are sent to YouTube on upload.
 ## Revoking access
 
 Access can be revoked at any time on the Google account's security page: https://myaccount.google.com/permissions
-(choose [APP NAME], then "Remove access"). After that the tool can no longer upload, and its stored refresh token stops
+(choose ShortsUploader, then "Remove access"). After that the tool can no longer upload, and its stored refresh token stops
 working. The operator then deletes the stored parameter with `aws ssm delete-parameter`.
 
 ## Changes
