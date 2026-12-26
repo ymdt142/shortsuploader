@@ -1,13 +1,13 @@
 # Terms of Service
 
-_Last updated: [DATE]_
+_Last updated: 26/12/2026_
 
-These terms cover **[APP NAME]**, a private tool run by **[OPERATOR NAME]** that uploads short videos to the operator's own
-YouTube channels. Contact: **[CONTACT EMAIL]**.
+These terms cover **ShortsUploader**, a private tool run by **Te Ti Kai** that uploads short videos to the operator's own
+YouTube channels. Contact: **ymdt142@gmail.com**.
 
 ## YouTube
 
-[APP NAME] uses YouTube API Services. By using it you agree to be bound by the YouTube Terms of Service:
+ShortsUploader uses YouTube API Services. By using it you agree to be bound by the YouTube Terms of Service:
 https://www.youtube.com/t/terms
 
 How Google handles data is described in the Google Privacy Policy: https://policies.google.com/privacy
@@ -21,7 +21,7 @@ How Google handles data is described in the Google Privacy Policy: https://polic
 
 ## Data
 
-What the tool stores, and how to revoke its access, is described in the Privacy Policy: [PRIVACY POLICY URL]
+What the tool stores, and how to revoke its access, is described in the Privacy Policy: https://ymdt142.github.io/shortsuploader/privacy.html
 
 ## No warranty
 
